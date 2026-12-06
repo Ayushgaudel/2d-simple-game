@@ -3,8 +3,8 @@
 [ext_resource type="PackedScene" uid="uid://cjl85qf204jy0" path="res://scenes/player.tscn" id="1_uwrxv"]
 [ext_resource type="Texture2D" uid="uid://dx3p3p2fcof8x" path="res://assets/platformer_assets/sprites/world_tileset.png" id="2_yqjtg"]
 [ext_resource type="PackedScene" uid="uid://ckdlg8t6cj8t0" path="res://scenes/platform.tscn" id="3_lnu2h"]
-
-[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_wlb43"]
+[ext_resource type="PackedScene" uid="uid://7q18aytjp6lf" path="res://scenes/coin.tscn" id="4_lbhrr"]
+[ext_resource type="PackedScene" uid="uid://covo7lqlhtyx8" path="res://scenes/killzone.tscn" id="5_iywne"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lnu2h"]
 texture = ExtResource("2_yqjtg")
@@ -251,6 +251,8 @@ _data = {
 &"move": SubResource("Animation_u5sy4")
 }
 
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_8o6yl"]
+
 [node name="Game" type="Node2D" unique_id=2102760143]
 
 [node name="player" parent="." unique_id=1112451066 instance=ExtResource("1_uwrxv")]
@@ -258,13 +260,11 @@ position = Vector2(1, -2)
 
 [node name="Camera2D" type="Camera2D" parent="player" unique_id=469833773]
 zoom = Vector2(4, 4)
+limit_bottom = 120
+limit_smoothed = true
 position_smoothing_enabled = true
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=903987464]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1988683584]
-position = Vector2(0, 20)
-shape = SubResource("WorldBoundaryShape2D_wlb43")
 
 [node name="TileMap" type="TileMap" parent="." unique_id=543924287]
 tile_set = SubResource("TileSet_wlb43")
@@ -284,3 +284,42 @@ position = Vector2(409, -93)
 [node name="AnimationPlayer" type="AnimationPlayer" parent="platform2" unique_id=403598291]
 libraries/ = SubResource("AnimationLibrary_gee14")
 autoplay = &"move"
+
+[node name="coin" parent="." unique_id=1720866836 instance=ExtResource("4_lbhrr")]
+position = Vector2(71, -37)
+
+[node name="coin2" parent="." unique_id=1895700487 instance=ExtResource("4_lbhrr")]
+position = Vector2(1144, -84)
+
+[node name="coin3" parent="." unique_id=1776446632 instance=ExtResource("4_lbhrr")]
+position = Vector2(2297, -262)
+
+[node name="coin4" parent="." unique_id=1819702813 instance=ExtResource("4_lbhrr")]
+position = Vector2(2106, -229)
+
+[node name="coin5" parent="." unique_id=114547319 instance=ExtResource("4_lbhrr")]
+position = Vector2(1527, -100)
+
+[node name="coin6" parent="." unique_id=1236863587 instance=ExtResource("4_lbhrr")]
+position = Vector2(937, -85)
+
+[node name="coin7" parent="." unique_id=263781708 instance=ExtResource("4_lbhrr")]
+position = Vector2(435, -57)
+
+[node name="coin8" parent="." unique_id=367146314 instance=ExtResource("4_lbhrr")]
+position = Vector2(684, 11)
+
+[node name="coin9" parent="." unique_id=1638370268 instance=ExtResource("4_lbhrr")]
+position = Vector2(393, -4)
+
+[node name="coin10" parent="." unique_id=599844827 instance=ExtResource("4_lbhrr")]
+position = Vector2(139, -85)
+
+[node name="coin11" parent="." unique_id=880512565 instance=ExtResource("4_lbhrr")]
+position = Vector2(218, -4)
+
+[node name="killzone" parent="." unique_id=1337831555 instance=ExtResource("5_iywne")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="killzone" unique_id=1772986207]
+position = Vector2(-140, 195)
+shape = SubResource("WorldBoundaryShape2D_8o6yl")

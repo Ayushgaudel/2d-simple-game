@@ -43,6 +43,7 @@ animations = [{
 radius = 6.0
 
 [node name="player" type="CharacterBody2D" unique_id=1112451066]
+collision_layer = 2
 script = ExtResource("1_3vyb7")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=181223705]

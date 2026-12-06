@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b2r64615vokpi"
-path="res://.godot/imported/platforms.png-9af175688695b06091faa0c978531708.ctex"
+uid="uid://pdexk3do1gtl"
+path="res://.godot/imported/knight.png-4b83cafab0a248b6725efe051c3d8b91.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/brackeys_platformer_assets/sprites/platforms.png"
-dest_files=["res://.godot/imported/platforms.png-9af175688695b06091faa0c978531708.ctex"]
+source_file="res://assets/platformer_assets/sprites/knight.png"
+dest_files=["res://.godot/imported/knight.png-4b83cafab0a248b6725efe051c3d8b91.ctex"]
 
 [params]
 

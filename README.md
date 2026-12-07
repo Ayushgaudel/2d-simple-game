@@ -30,7 +30,16 @@ As shown above, you can collect coins in this game, your role is to collect all 
 
 ### My inspiration:
 I wondered if i could create my own 2D game or not, and then. i started my journey and learned godot to make game and play by myself.
-i always wanted to create my own game>
+i always wanted to create my own game.
+
+
+### Youtube discloser:
+I have used assets from a youtube tutorial and made the game following the youtube tutorial, I had made significant channges from the tutorial.
+I have completely changed the scenario of the game
+this is the tutorial i followed "https://youtu.be/LOhfqjmasi0"
+
+I declare that my game experience is completely different from the tutorial and i have made the game in large area then the tutorial.
+In my game there are many slimes, more traps, bigger area to play, different pattern of ground and more things have been changed in this game
 
 
 

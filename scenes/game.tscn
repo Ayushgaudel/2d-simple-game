@@ -8,7 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://covo7lqlhtyx8" path="res://scenes/killzone.tscn" id="5_iywne"]
 [ext_resource type="PackedScene" uid="uid://bn203gyjy6n67" path="res://scenes/slime.tscn" id="6_p57ef"]
 [ext_resource type="FontFile" uid="uid://bffkpg7xj748j" path="res://assets/platformer_assets/fonts/flappyfont.TTF" id="7_u5sy4"]
-[ext_resource type="AudioStream" uid="uid://dmao77khw7o78" path="res://assets/platformer_assets/music/time_for_adventure.mp3" id="9_0tnpc"]
+[ext_resource type="PackedScene" uid="uid://w2gmpf6f5o2" path="res://scenes/music.tscn" id="9_0tnpc"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lnu2h"]
 texture = ExtResource("2_yqjtg")
@@ -477,6 +477,5 @@ position = Vector2(1212, -275)
 [node name="slime6" parent="slime" unique_id=2042653090 instance=ExtResource("6_p57ef")]
 position = Vector2(221, 15)
 
-[node name="Music" type="AudioStreamPlayer2D" parent="." unique_id=997775261]
+[node name="Music" parent="." unique_id=886733369 instance=ExtResource("9_0tnpc")]
 position = Vector2(832, -145)
-stream = ExtResource("9_0tnpc")

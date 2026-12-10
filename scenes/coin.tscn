@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cu32m0iamjqxc" path="res://scripts/coin.gd" id="1_i64fm"]
 [ext_resource type="Texture2D" uid="uid://cw5wrq10x7mx3" path="res://assets/platformer_assets/sprites/coin.png" id="1_svk5y"]
-[ext_resource type="AudioStream" uid="uid://cp1k2mrpxsbcg" path="res://assets/platformer_assets/sounds/coin.wav" id="3_11l1o"]
+[ext_resource type="AudioStream" uid="uid://gooul3lvdd2b" path="res://assets/platformer_assets/sounds/power_up.wav" id="3_11l1o"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_nhxoo"]
 atlas = ExtResource("1_svk5y")

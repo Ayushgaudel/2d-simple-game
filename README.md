@@ -38,8 +38,4 @@ i always wanted to create my own game.
 #### BUILT WITH GD SCRIPT
 
 
-### AI discloser:
-The character is made my gemini
-
-
 

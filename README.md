@@ -38,4 +38,7 @@ i always wanted to create my own game.
 #### BUILT WITH GD SCRIPT
 
 
+#### AI DISCLOSER:
+To be honest i was bored and made my own character with help of gemini
+
 

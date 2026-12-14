@@ -7,6 +7,7 @@ and make sure that they don't kill you, if they even touch you you will be respw
 make sure that there are no check point due to which this game becomes tough.
 
 YOU can also listen to the background music, which would definitely make you crave to play.
+One crazy thing you can do in this game is that, you are not only playing as one character. When you run you transform into another character and when you jump you become a coin. When you stay idle you become a slime
 
 
 ### MANUAL TO PLAY:
@@ -38,7 +39,15 @@ i always wanted to create my own game.
 #### BUILT WITH GD SCRIPT
 
 
-#### AI DISCLOSER:
-To be honest i was bored and made my own character with help of gemini
+### YOUTUBE DISCLOSER:
+I made this game using a youtube tutorial but my game is fully different from the youtube tutorial,
+i have added many features:
+i have made multi character feature
+i have added more platform
+crazy sound effect and background
+more enemies (slime)
+i have changed the theme of the game totally
 
+here is the youtube video i followed to make this game
+https://youtu.be/LOhfqjmasi0
 

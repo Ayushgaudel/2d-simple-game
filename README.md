@@ -16,14 +16,14 @@ you can use "D" to move right and "A" to move left. You can also us space bar, W
 
 ### SCREENSHOTS:
 
-<img width="663" height="380" alt="Screenshot 2026-12-14 at 8 53 25 PM" src="https://github.com/user-attachments/assets/25d1cdbc-d101-4175-999e-2584ced0de29" />
-
+<img width="652" height="360" alt="Screenshot 2026-12-14 at 8 41 12 PM" src="https://github.com/user-attachments/assets/bafcdfd6-f3b6-4921-8938-6bf15760b7ed" />
 
 As shown here, there are traps in this game.You have to be aware about this, if you fall here you get respwaned from the starting in the game.There are many gaps like 
 this in which you could fall and die.
 
-<img width="652" height="360" alt="Screenshot 2026-12-14 at 8 41 12 PM" src="https://github.com/user-attachments/assets/bafcdfd6-f3b6-4921-8938-6bf15760b7ed" />
 
+
+<img width="663" height="380" alt="Screenshot 2026-12-14 at 8 53 25 PM" src="https://github.com/user-attachments/assets/25d1cdbc-d101-4175-999e-2584ced0de29" />
 
 As shown above, you can collect coins in this game, your role is to collect all the coins from the game and reach the end point.
 

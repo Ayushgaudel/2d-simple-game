@@ -36,16 +36,3 @@ i always wanted to create my own game.
 
 #### BUILT WITH GD SCRIPT
 
-
-### YOUTUBE DISCLOSER:
-I made this game using a youtube tutorial but my game is fully different from the youtube tutorial,
-i have added many features:
-i have made multi character feature
-i have added more platform
-crazy sound effect and background
-more enemies (slime)
-i have changed the theme of the game totally
-
-here is the youtube video i followed to make this game
-https://youtu.be/LOhfqjmasi0
-

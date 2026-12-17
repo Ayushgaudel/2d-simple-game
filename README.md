@@ -36,3 +36,6 @@ i always wanted to create my own game.
 
 #### BUILT WITH GD SCRIPT
 
+### Youtube:
+i used a tutorial to get assets and took some idea from the the youtube and made a wonderful
+game.

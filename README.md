@@ -24,7 +24,6 @@ this in which you could fall and die.
 
 
 
-<img width="663" height="380" alt="Screenshot 2026-12-14 at 8 53 25 PM" src="https://github.com/user-attachments/assets/25d1cdbc-d101-4175-999e-2584ced0de29" />
 
 As shown above, you can collect coins in this game, your role is to collect all the coins from the game and reach the end point.
 
